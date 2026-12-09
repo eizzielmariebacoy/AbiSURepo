@@ -25,12 +25,13 @@ Clone the repository or download the ZIP file containing all front-end and back-
 
 CONFIGURE SMS API (sms_config.php)
 
-Create a separate PHP file named sms_config.php in the root directory and paste your generated SMS API key:
+Create a separate PHP file named sms_config.php in the root directory and paste your generated SMS API key (provided by your chosen SMS gateway provider:
 
 <?php
-// sms_config.php
-define('SMS_API_KEY', 'YOUR_GENERATED_API_KEY_HERE');
-define('SMS_SENDER_NAME', 'YOUR_SMS_SENDER_NAME_HERE'); 
+return [
+    'api_key' => 'YOUR API KEY',
+    'api_secret' => 'YOUR API SECRET',
+];
 
 
 SET UP THE DATABASE
