@@ -1,6 +1,6 @@
 # abisu
 
-Ab!SU is a weather advisory and class suspension system developed for CSC 106 - SOFTWARE ENGINEERING 1.
+Ab!SU is a weather advisory and class suspension SMS system developed for CSC 106 - SOFTWARE ENGINEERING 1.
 
 
 PROJECT STRUCTURE & SOURCE CODE
