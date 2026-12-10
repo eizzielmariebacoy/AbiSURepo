@@ -40,7 +40,7 @@ const TYPES = {
       afternoon: { label: "Afternoon classes", text: "AFTERNOON CLASSES SUSPENDED", online: true }
     },
     build: (lv, v, L) =>
-      `AbiSU CLASS SUSPENSION NOTICE:\n${L.text} on ${v.date} per Memo${v.memo}.${L.online ? " Online classes proceed as scheduled." : ""}`,
+      `AbiSU CLASS SUSPENSION NOTICE:\n${L.text} on ${v.date} per Memo ${v.memo}.${L.online ? " Online classes proceed as scheduled." : ""}`,
     sample: () => ({})
   }
 };
@@ -275,7 +275,8 @@ if (confirmBtn) {
         );
       }
 
-      toast(`SMS accepted by provider for ${result.sent_count} recipient${result.sent_count === 1 ? "" : "s"}.`);
+      const acceptedSummary = `Provider accepted ${result.accepted_count} message${result.accepted_count === 1 ? "" : "s"}. Check CloudSMS Message History for delivery status.`;
+      toast(result.history_saved === false ? `${acceptedSummary} Local history could not be saved.` : acceptedSummary);
       state.values = { temp: "", date: "", memo: "" };
       renderForm();
       renderPreview();
